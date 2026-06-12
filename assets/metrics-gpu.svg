@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" width="220" height="140">
+  <defs>
+    <linearGradient id="gpuGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00BCD4"/>
+      <stop offset="100%" stop-color="#26C6DA"/>
+    </linearGradient>
+    <linearGradient id="bgGrad4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" rx="12" ry="12" width="220" height="140" fill="url(#bgGrad4)" stroke="#2a2a4e" stroke-width="1"/>
+  <rect x="0" y="0" rx="12" ry="12" width="220" height="4" fill="url(#gpuGrad)"/>
+  <text x="110" y="32" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#8888aa" font-weight="500" letter-spacing="1.5">GPU MONITORING</text>
+  <!-- Simulated gauge arc -->
+  <path d="M 65 85 A 45 45 0 0 1 155 85" fill="none" stroke="#2a2a4e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 65 85 A 45 45 0 0 1 135 50" fill="none" stroke="url(#gpuGrad)" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <text x="110" y="78" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="26" fill="#00BCD4" font-weight="700">62%</text>
+  <text x="110" y="96" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="10" fill="#667799">GPU Utilization</text>
+  <!-- Three mini stats -->
+  <text x="45" y="120" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="8" fill="#667799">63°C</text>
+  <text x="110" y="120" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="8" fill="#667799">157W</text>
+  <text x="175" y="120" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="8" fill="#667799">11.1/24GB</text>
+  <text x="45" y="131" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="7.5" fill="#444466">Temp</text>
+  <text x="110" y="131" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="7.5" fill="#444466">Power</text>
+  <text x="175" y="131" text-anchor="middle" font-family="'SF Pro', 'Segoe UI', -apple-system, sans-serif" font-size="7.5" fill="#444466">Memory</text>
+</svg>
